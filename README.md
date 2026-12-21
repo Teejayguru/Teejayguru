@@ -1,6 +1,6 @@
 <p><img src="banner.svg" alt="Gurubalan V, SEO Executive and Full Stack Java Developer, Madurai" width="100%"></p>
 
-<p align="center"><a href="https://teejayguru.github.io/seo-executive-portfolio/"><img src="https://img.shields.io/badge/Portfolio-3a3d44?style=for-the-badge" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/gurubalan-v-a95a10255/"><img src="https://img.shields.io/badge/LinkedIn-3a3d44?style=for-the-badge" alt="LinkedIn"></a> <a href="https://www.hackerrank.com/profile/Teejayguru07"><img src="https://img.shields.io/badge/HackerRank-3a3d44?style=for-the-badge&logo=hackerrank&logoColor=f7f1e6" alt="HackerRank"></a></p>
+<p align="center"><a href="https://gurubalanv.github.io/seo-executive-portfolio/"><img src="https://img.shields.io/badge/Portfolio-3a3d44?style=for-the-badge" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/gurubalan-v-a95a10255/"><img src="https://img.shields.io/badge/LinkedIn-3a3d44?style=for-the-badge" alt="LinkedIn"></a> <a href="https://www.hackerrank.com/profile/Teejayguru07"><img src="https://img.shields.io/badge/HackerRank-3a3d44?style=for-the-badge&logo=hackerrank&logoColor=f7f1e6" alt="HackerRank"></a></p>
 
 ### About me
 
